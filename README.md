@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Arch + Hyprland Dotfiles
+# Hyprland Dotfiles
 
 **A lightweight, keyboard-driven Wayland setup on Arch Linux, powered by Hyprland's native Lua configuration.**
 
