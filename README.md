@@ -33,7 +33,7 @@
 
 Switch wallpapers on the fly via Rofi (<kbd>Super</kbd> + <kbd>W</kbd>, automatically syncs the `hyprlock` lock screen backdrop) or shuffle randomly by clicking the wallpaper icon on Waybar.
 
-<details open>
+<details>
 <summary><b>Included Wallpapers (4)</b></summary>
 
 | <img src="wallpapers/Arizona.webp" width="100%" alt="Arizona wallpaper"> | <img src="wallpapers/Sunset.webp" width="100%" alt="Sunset wallpaper"> |
