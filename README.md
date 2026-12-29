@@ -2,7 +2,7 @@
 
 # ⚡ Arch + Hyprland Dotfiles
 
-**A lightweight, keyboard-driven Wayland setup on Arch Linux — powered by Hyprland's native Lua configuration.**
+**A lightweight, keyboard-driven Wayland setup on Arch Linux, powered by Hyprland's native Lua configuration.**
 
 [![OS](https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white&labelColor=131517)](https://archlinux.org/)
 [![WM](https://img.shields.io/badge/WM-Hyprland_0.55%2B_(Lua)-58E1FF?style=for-the-badge&logo=wayland&logoColor=white&labelColor=131517)](https://hypr.land/)
@@ -20,18 +20,18 @@
 
 <div align="center">
   <img src="screenshots/image_1.png" width="100%" alt="Desktop overview with Waybar, Fastfetch, Cava, and clock-rs">
-  <p><sub><b>Desktop Overview</b> — Floating <code>kitty</code> windows with <code>fastfetch</code>, <code>cava</code>, and <code>clock-rs</code> under a minimal <code>waybar</code></sub></p>
+  <p><sub><b>Desktop Overview</b>: Floating <code>kitty</code> windows with <code>fastfetch</code>, <code>cava</code>, and <code>clock-rs</code> under a minimal <code>waybar</code></sub></p>
 </div>
 
 | <img src="screenshots/image_2.png" width="100%" alt="SwayNC control center, Unimatrix, and clock-rs"> | <img src="screenshots/image_3.png" width="100%" alt="Yazi TUI file manager"> |
 | :---: | :---: |
-| **Control Center** — `swaync` quick toggles, MPRIS card, `unimatrix` & `clock-rs` | **File Manager** — `yazi` TUI file browser |
+| **Control Center:** `swaync` quick toggles, MPRIS card, `unimatrix` & `clock-rs` | **File Manager:** `yazi` TUI file browser |
 | <img src="screenshots/image_4.png" width="100%" alt="LunarVim, Rofi app launcher, Unimatrix, and star chart"> | <img src="screenshots/image_5.png" width="100%" alt="Hyprlock lock screen"> |
-| **Launcher & Workflow** — `rofi` app launcher over LunarVim, `unimatrix` & star chart | **Lock Screen** — `hyprlock` with blurred backdrop, staggered clock & uptime |
+| **Launcher & Workflow:** `rofi` app launcher over LunarVim, `unimatrix` & star chart | **Lock Screen:** `hyprlock` with blurred backdrop, staggered clock & uptime |
 
 ### 🖼️ Wallpapers
 
-Switch wallpapers on the fly via Rofi (<kbd>Super</kbd> + <kbd>W</kbd> — automatically syncs the `hyprlock` lock screen backdrop) or shuffle randomly by clicking the wallpaper icon on Waybar.
+Switch wallpapers on the fly via Rofi (<kbd>Super</kbd> + <kbd>W</kbd>, automatically syncs the `hyprlock` lock screen backdrop) or shuffle randomly by clicking the wallpaper icon on Waybar.
 
 <details open>
 <summary><b>Included Wallpapers (4)</b></summary>
@@ -56,9 +56,9 @@ Built to run smoothly even on laptops and desktops **without a dedicated GPU**.
 | **RAM Usage** | `300–400 MB` | `Hyprland` + `Waybar` + `SwayNC` combined |
 | **Config Format** | `Lua` (`hyprland.lua`) | Native Hyprland **v0.55+** Lua API |
 
-- **Modular Rofi Suite** — Dedicated themes for App Launcher, Clipboard History (with image preview support), Emoji Picker, and Wallpaper Switcher.
-- **Top Pill Waybar** — Live weather (`wttr.in`), Pacman update counter, CPU/battery telemetry, MPRIS media status, SwayNC indicator, and one-click `wlogout`.
-- **Smooth Eye Candy, Low Overhead** — Tuned blur, rounded corners, custom cubic-bezier animations, `awww` animated wallpaper transitions, and `hyprsunset` night light (`4800K`).
+- **Modular Rofi Suite:** Dedicated themes for App Launcher, Clipboard History (with image preview support), Emoji Picker, and Wallpaper Switcher.
+- **Top Pill Waybar:** Live weather (`wttr.in`), Pacman update counter, CPU/battery telemetry, MPRIS media status, SwayNC indicator, and one-click `wlogout`.
+- **Smooth Eye Candy, Low Overhead:** Tuned blur, rounded corners, custom cubic-bezier animations, `awww` animated wallpaper transitions, and `hyprsunset` night light (`4800K`).
 
 ---
 
