@@ -1,0 +1,9 @@
+# Enforce LF line endings for Linux dotfiles
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ogg binary

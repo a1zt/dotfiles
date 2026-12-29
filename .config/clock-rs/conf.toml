@@ -1,0 +1,15 @@
+[general]
+color = "#4b79d8"
+interval = 150
+blink = true
+bold = false
+
+[position]
+horizontal = "center"
+vertical = "center"
+
+[date]
+fmt = "%a, %d %b, %Y"
+use_12h = true
+utc = false
+hide_seconds = true
